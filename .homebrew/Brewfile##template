@@ -10,6 +10,7 @@ brew "qemu"
 cask "1password"
 cask "docker-desktop"
 cask "teamviewer"
+mas "Amphetamine", id: 937984704
 mas "Slack", id: 803453959
 mas "WhatsApp", id: 310633997
 mas "Xcode", id: 497799835
