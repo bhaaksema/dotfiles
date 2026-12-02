@@ -5,12 +5,10 @@ cask "raspberry-pi-imager"
 cask "spotify"
 {% endif %}
 {% if yadm.class == "Work" %}
-brew "mas"
 brew "qemu"
 cask "1password"
 cask "docker-desktop"
 cask "teamviewer"
-mas "Amphetamine", id: 937984704
 mas "Slack", id: 803453959
 mas "WhatsApp", id: 310633997
 mas "Xcode", id: 497799835
@@ -18,6 +16,7 @@ mas "Xcode", id: 497799835
 brew "fish"
 brew "gh"
 brew "glab"
+brew "mas"
 brew "node"
 brew "rust"
 brew "starship"
@@ -32,3 +31,4 @@ cask "signal"
 cask "tailscale-app"
 cask "thebrowsercompany-dia"
 cask "zed"
+mas "Amphetamine", id: 937984704
