@@ -8,13 +8,20 @@
     "sessionUrl": false
   },
   "enabledPlugins": {
-    "caveman@caveman": true
+    "caveman@caveman": true,
+    "terraform@hashicorp": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
       "source": {
         "source": "github",
         "repo": "JuliusBrussee/caveman"
+      }
+    },
+    "hashicorp": {
+      "source": {
+        "source": "github",
+        "url": "hashicorp/agent-skills"
       }
     }
   },
