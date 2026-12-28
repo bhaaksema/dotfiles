@@ -1,3 +1,5 @@
+brew shellenv fish | source
+
 if status is-interactive
     set -g fish_greeting
     yadm pull --quiet &
