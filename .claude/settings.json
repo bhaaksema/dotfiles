@@ -21,7 +21,7 @@
     "hashicorp": {
       "source": {
         "source": "github",
-        "url": "hashicorp/agent-skills"
+        "repo": "hashicorp/agent-skills"
       }
     }
   },
